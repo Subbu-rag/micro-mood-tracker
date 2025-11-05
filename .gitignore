@@ -1,0 +1,20 @@
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore virtual environment
+venv/
+
+# Ignore model files
+models/
+*.joblib
+
+# Ignore data captured locally
+data/mood_log.csv
+
+# Ignore output plots
+outputs/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
